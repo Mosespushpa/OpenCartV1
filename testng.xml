@@ -1,0 +1,15 @@
+<suite name="Suite" >
+    <listeners>
+        <listener class-name="utilities.ExtentListener"/>
+    </listeners>
+
+    <test name="chrometest">
+        <parameter name="os" value="Windows"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="testCases.TC_001_AccountRegistrationTest"/>
+            <class name="testCases.TC_002_LoginTest"/>
+            <class name="testCases.TC_003_DDTLogin"/>
+        </classes>
+    </test>
+</suite>

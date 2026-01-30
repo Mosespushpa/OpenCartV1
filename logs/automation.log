@@ -1,0 +1,432 @@
+2026-01-30 09:57:40 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 09:57:40 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 09:57:50 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 09:57:50 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 09:57:51 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 09:57:51 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-01-30 09:57:53 INFO  TC_001_AccountRegistrationTest:43 - Validating expected message..
+2026-01-30 09:57:54 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2026-01-30 09:57:54 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 09:57:59 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 09:57:59 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 09:58:00 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 09:58:00 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 09:58:01 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 09:58:18 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 09:58:20 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 09:58:20 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 09:58:23 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 09:58:23 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 09:58:25 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 09:58:25 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 09:58:36 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 09:58:36 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 09:58:39 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:02:29 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:02:29 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:02:38 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:02:38 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:02:38 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:02:38 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:02:48 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: MicrosoftEdge=144.0.3719.92)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [c4a0f18f1ab95be2d347f1123d5ad24d, clickElement {id=f.FCEB2229D4AD528024038683B608CCAB.d.9C7DE06D2EC4B17704BA2BA2E5491849.e.61}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.92, fedcm:accounts: true, goog:processID: 20616, ms:edgeOptions: {debuggerAddress: localhost:52809}, msedge: {msedgedriverVersion: 144.0.3719.92 (8380d6794b22..., userDataDir: C:\Users\2457247\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 144.0.3719.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (c4a0f18f1ab95be2d347f1123d5ad24d)] -> xpath: //a[normalize-space()='Register']]
+Session ID: c4a0f18f1ab95be2d347f1123d5ad24d
+2026-01-30 10:02:48 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:02:58 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: MicrosoftEdge=144.0.3719.92)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [c4a0f18f1ab95be2d347f1123d5ad24d, clickElement {id=f.FCEB2229D4AD528024038683B608CCAB.d.9C7DE06D2EC4B17704BA2BA2E5491849.e.61}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.92, fedcm:accounts: true, goog:processID: 20616, ms:edgeOptions: {debuggerAddress: localhost:52809}, msedge: {msedgedriverVersion: 144.0.3719.92 (8380d6794b22..., userDataDir: C:\Users\2457247\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 144.0.3719.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (c4a0f18f1ab95be2d347f1123d5ad24d)] -> xpath: //a[normalize-space()='Register']]
+Session ID: c4a0f18f1ab95be2d347f1123d5ad24d
+2026-01-30 10:02:58 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:03:05 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:03:05 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:03:06 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:03:06 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:03:08 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:03:18 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:03:19 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:03:25 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:03:28 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:03:28 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:03:30 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:03:30 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:03:32 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:03:32 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:03:44 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:03:44 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:03:46 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2026-01-30 10:09:32 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:09:32 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:09:41 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:09:41 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:09:41 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:09:41 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:09:52 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [81ac9973660f2bc3f25e9c686bb39d80, clickElement {id=f.7E29DD9BE63F683D1B1291E261D15EEC.d.AA647CD03EE4ECACC18E121B61112E55.e.99}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2457247\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51031}, goog:processID: 320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (81ac9973660f2bc3f25e9c686bb39d80)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 81ac9973660f2bc3f25e9c686bb39d80
+2026-01-30 10:09:52 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:10:02 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [81ac9973660f2bc3f25e9c686bb39d80, clickElement {id=f.7E29DD9BE63F683D1B1291E261D15EEC.d.AA647CD03EE4ECACC18E121B61112E55.e.99}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2457247\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51031}, goog:processID: 320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (81ac9973660f2bc3f25e9c686bb39d80)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 81ac9973660f2bc3f25e9c686bb39d80
+2026-01-30 10:10:02 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:10:08 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:10:08 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:10:08 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:10:08 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:10:09 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:10:10 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:10:10 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:10:11 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:10:11 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:10:11 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:10:28 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:10:42 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:10:42 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:02 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:03 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:23 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:24 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:44 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:11:45 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:12:05 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:17:43 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:17:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:18:39 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:18:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:19:53 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:19:54 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:20:03 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:20:03 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:20:03 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:20:03 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:20:13 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0956b54f1c5c81b90ce8ee293dbfdd40, clickElement {id=f.D054168A28F0C8502A00148004501142.d.598A2A4EBB63FEC7C89310CF686301D0.e.97}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2457247\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59435}, goog:processID: 20540, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (0956b54f1c5c81b90ce8ee293dbfdd40)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 0956b54f1c5c81b90ce8ee293dbfdd40
+2026-01-30 10:20:13 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:20:24 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [0956b54f1c5c81b90ce8ee293dbfdd40, clickElement {id=f.D054168A28F0C8502A00148004501142.d.598A2A4EBB63FEC7C89310CF686301D0.e.97}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\2457247\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59435}, goog:processID: 20540, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: chrome on Windows 11 (0956b54f1c5c81b90ce8ee293dbfdd40)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 0956b54f1c5c81b90ce8ee293dbfdd40
+2026-01-30 10:20:24 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:20:29 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:20:29 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:20:30 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:20:30 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:20:30 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:20:33 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:20:34 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:20:34 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:20:34 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:20:34 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:20:52 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:04 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:04 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:24 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:25 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:45 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:21:45 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:22:06 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:22:06 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:22:27 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:25:35 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:25:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 10:25:44 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:25:44 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:25:44 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:25:44 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:25:54 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: MicrosoftEdge=144.0.3719.92)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [15809f2320f70f2ea197d7b4ca0ea452, clickElement {id=f.E94CC92F6C3033115DBD89D63C834DA4.d.72346A66ED4D74A0EF58CAF64EBA8F43.e.62}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.92, fedcm:accounts: true, goog:processID: 24360, ms:edgeOptions: {debuggerAddress: localhost:61581}, msedge: {msedgedriverVersion: 144.0.3719.92 (8380d6794b22..., userDataDir: C:\Users\2457247\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 144.0.3719.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (15809f2320f70f2ea197d7b4ca0ea452)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 15809f2320f70f2ea197d7b4ca0ea452
+2026-01-30 10:25:54 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:26:04 ERROR TC_001_AccountRegistrationTest:52 - Test failed: element not interactable
+  (Session info: MicrosoftEdge=144.0.3719.92)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.remote.RemoteWebDriver
+Command: [15809f2320f70f2ea197d7b4ca0ea452, clickElement {id=f.E94CC92F6C3033115DBD89D63C834DA4.d.72346A66ED4D74A0EF58CAF64EBA8F43.e.62}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.92, fedcm:accounts: true, goog:processID: 24360, ms:edgeOptions: {debuggerAddress: localhost:61581}, msedge: {msedgedriverVersion: 144.0.3719.92 (8380d6794b22..., userDataDir: C:\Users\2457247\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: Windows 11, proxy: Proxy(), se:bidiEnabled: false, se:cdp: ws://10.232.46.203:4444/ses..., se:cdpVersion: 144.0.3719.92, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[RemoteWebDriver: MicrosoftEdge on Windows 11 (15809f2320f70f2ea197d7b4ca0ea452)] -> xpath: //a[normalize-space()='Register']]
+Session ID: 15809f2320f70f2ea197d7b4ca0ea452
+2026-01-30 10:26:04 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:26:15 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:26:15 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:26:15 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:26:15 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:26:53 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:26:53 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:14 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:14 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:35 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:35 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:55 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:27:56 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:28:05 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:28:05 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:28:11 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-01-30 10:28:12 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:28:12 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 10:28:12 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-01-30 10:28:14 INFO  TC_001_AccountRegistrationTest:43 - Validating expected message..
+2026-01-30 10:28:14 INFO  TC_001_AccountRegistrationTest:48 - Test passed
+2026-01-30 10:28:14 INFO  TC_001_AccountRegistrationTest:57 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:28:16 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:28:17 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-01-30 10:28:19 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-01-30 10:28:19 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-01-30 10:28:20 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:28:20 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:28:20 INFO  TC_002_LoginTest:34 - clicked on login button..
+2026-01-30 10:34:24 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:34:24 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:35:03 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:35:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:36:02 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:36:02 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:43:15 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:43:16 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:51:07 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:51:07 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:51:50 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 10:51:50 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 10:51:54 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 10:51:55 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 10:51:55 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 10:51:55 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 10:51:57 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 10:51:57 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 10:51:57 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 10:52:03 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 10:52:03 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 10:52:03 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 10:52:03 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 10:52:05 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 10:52:23 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 10:52:25 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 10:52:25 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 10:52:27 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 10:52:27 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 10:52:29 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 10:52:29 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 10:52:40 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 10:52:40 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 10:52:42 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:19:57 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 11:19:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 11:20:05 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:20:05 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:20:06 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:20:06 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:20:07 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:20:09 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:20:09 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:20:17 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:20:17 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:20:17 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:20:17 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:20:17 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:20:39 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:20:41 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:20:41 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:20:44 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:20:44 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:20:46 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:20:46 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:20:56 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:20:56 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:20:58 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:23:46 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\grouping.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 11:23:46 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\grouping.xml
+
+2026-01-30 11:23:50 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:23:50 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:23:51 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:23:51 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:23:52 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:23:52 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:23:52 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:24:01 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:24:01 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:24:01 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:24:01 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:24:02 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:24:02 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest ****
+2026-01-30 11:24:10 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:24:12 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:24:12 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:24:14 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:24:14 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:24:16 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:24:16 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:24:28 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:24:28 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:24:29 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:24:48 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 11:24:48 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 11:24:53 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:24:53 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:24:53 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:24:53 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:24:54 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:24:54 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:24:54 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:24:54 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:24:56 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:25:03 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:25:03 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:25:05 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:25:06 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:25:09 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest ****
+2026-01-30 11:25:09 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest ****
+2026-01-30 11:25:17 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:17 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:19 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:19 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:19 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:19 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:21 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:21 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:22 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:22 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:24 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:24 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:24 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:24 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:35 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:35 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:36 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:36 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:25:37 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:25:38 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:02 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\2457247\Automation\OpencartV1\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-01-30 11:27:02 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2457247\Automation\OpencartV1\testng.xml
+
+2026-01-30 11:27:10 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:27:10 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest *****
+2026-01-30 11:27:10 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:27:10 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-01-30 11:27:11 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:27:11 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:27:11 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-01-30 11:27:11 INFO  TC_001_AccountRegistrationTest:27 - Providing customer details...
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:41 - Validating expected message..
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:45 - Test passed
+2026-01-30 11:27:13 INFO  TC_001_AccountRegistrationTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2026-01-30 11:27:21 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:27:21 INFO  TC_002_LoginTest:16 - **** Starting TC_002_LoginTest ****
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:23 - clicked on myaccount link on the home page..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-01-30 11:27:22 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:27:23 INFO  TC_002_LoginTest:35 - clicked on login button..
+2026-01-30 11:27:23 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest ****
+2026-01-30 11:27:24 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest ****
+2026-01-30 11:27:34 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:34 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:36 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:36 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:37 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:37 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:39 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:39 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:40 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:40 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:41 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:41 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:42 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:42 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:53 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:53 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:53 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:53 INFO  TC_003_LoginDDT:25 - ***** Starting TC_003_LoginDDT *****
+2026-01-30 11:27:56 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****
+2026-01-30 11:27:56 INFO  TC_003_LoginDDT:66 - ***** Finished TC_003_LoginDDT *****

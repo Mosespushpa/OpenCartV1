@@ -1,0 +1,21 @@
+<suite name="Suite" thread-count="5" parallel="tests">
+    <listeners>
+        <listener class-name="utilities.ExtentListener"/>
+    </listeners>
+
+    <groups>
+        <run>
+            <include name="master"/>
+        </run>
+    </groups>
+
+    <test name="chrometest">
+        <parameter name="os" value="Windows"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="testCases.TC_001_AccountRegistrationTest"/>
+            <class name="testCases.TC_002_LoginTest"/>
+            <class name="testCases.TC_003_DDTLogin"/>
+        </classes>
+    </test>
+</suite>
